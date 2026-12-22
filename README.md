@@ -28,3 +28,15 @@ The formula installs the `Mads-<tag>-Darwin-universal.tar.gz` asset published by
     brew install pbosetti/mads/complot
 
 `Formula/complot.rb` is updated automatically by complot's release workflow.
+
+## Normii
+
+[Normii](https://github.com/pbosetti/Normii): menu bar companion for the Norwii N95s Pro
+and Arduino Nesso N1 presenters (macOS 14 or later).
+
+    brew install --cask pbosetti/mads/normii
+
+The app is not notarized: if macOS blocks the first launch, click **Open Anyway** in
+System Settings → Privacy & Security.
+
+After a new Normii release, run `./update.sh v0.8.0 normii` to bump the cask.
