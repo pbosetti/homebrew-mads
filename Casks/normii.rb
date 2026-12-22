@@ -1,6 +1,6 @@
 cask "normii" do
-  version "0.8.0"
-  sha256 "daba683eea402e97d97b6952f95083f50bef1b7b3f9ddef9e9b761a8acb57ea9"
+  version "0.8.1"
+  sha256 "0a31710556f20c6bd8537ae75241e20da971a3ab86583ad3e0d02d74a8001e12"
 
   url "https://github.com/pbosetti/Normii/releases/download/v#{version}/Normii-v#{version}.dmg"
   name "Normii"
